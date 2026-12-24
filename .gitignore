@@ -1,0 +1,23 @@
+# Quartus Prime / Intel FPGA
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sld
+*.sof
+*.pof
+*.qws
+
+# QuestaSim / ModelSim
+work/
+rtl_work/
+transcript
+vsim.wlf
+*.ini
